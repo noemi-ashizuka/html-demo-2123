@@ -1,0 +1,97 @@
+<h1>Welcome to the World of "The Guy Who Saw a Cockroach Before Bed" 🪳</h1>
+
+<p>Hey there! I'm just your average guy who was ready to sleep... until I saw <em>it</em> — a cockroach running across the room. No weapons, no plan, just pure panic and quick thinking. Armed with whatever I could grab, I became a late-night warrior.</p>
+
+<a href="https://spoon-tamago.com/?s=jimi+halloween" target="_blank">Jimi Halloween</a>
+
+<h2>Prepared for Nothing, Ready for Everything</h2>
+<p>When that bug appeared, I didn’t scream (okay, maybe a little). I simply transformed into “Half-asleep Samurai of the Tatami.” With a slipper in one hand and bug spray in the other, I stood my ground. This wasn’t about bravery — it was about survival.</p>
+
+<h2>The Spirit of Jimi Halloween</h2>
+<p>Forget vampires and superheroes — real courage happens when you face life’s little terrors head-on. Jimi Halloween celebrates the beauty of the everyday: awkward train rides, broken umbrellas, and yes — unexpected cockroaches. It’s a tribute to the people who make ordinary life quietly epic.</p>
+
+<h2>Interests:</h2>
+<p>In my downtime (when there are no cockroaches around), I enjoy relaxing with late-night snacks, pretending to clean, and scrolling memes about being an adult. I’m also passionate about quick reflexes and household improvisation.</p>
+
+<h2>What People Are Saying:</h2>
+<p>"A true domestic warrior — I’ve been there, man. Respect." - <strong>Lorenzo Panneman</strong></p>
+<p>"This captures my soul. Every summer night in Japan, this is me." - <strong>Alesya Sewell</strong></p>
+<p>"The realism... the fear... the slipper. 10/10 costume." - <strong>
+Felipe da Silva</strong></p>
+
+
+
+Fontawesome icons
+
+<li><a href="#"><i class="fa-solid fa-bug"></i></a></li>
+<li><a href="#"><i class="fa-solid fa-spray-can-sparkles"></i></i></a></li>
+<li><a href="#"><i class="fa-solid fa-ghost"></i></li>
+
+Colors: 
+red #8D292C;
+blue #2a2652;
+text #222222;
+text-shadow for titles if needed #b6b6b6
+
+
+Fonts:
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&family=TASA+Orbiter:wght@400..800&display=swap');
+
+body {
+  font-family: "TASA Orbiter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #bbafa8;
+  background-image: url("data:image/svg+xml,%3Csvg width='52' height='26' viewBox='0 0 52 26' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232d438c' fill-opacity='0.4'%3E%3Cpath d='M10 10c0-2.21-1.79-4-4-4-3.314 0-6-2.686-6-6h2c0 2.21 1.79 4 4 4 3.314 0 6 2.686 6 6 0 2.21 1.79 4 4 4 3.314 0 6 2.686 6 6 0 2.21 1.79 4 4 4v2c-3.314 0-6-2.686-6-6 0-2.21-1.79-4-4-4-3.314 0-6-2.686-6-6zm25.464-1.95l8.486 8.486-1.414 1.414-8.486-8.486 1.414-1.414z' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #2a2652;
+  /* text-shadow: 0 0 8px #B6B6B6; */
+}
+
+h1 {
+  color: #8D292C;
+}
+
+
+Button animation
+
+.btn-blue {
+  background-color: #2a2652;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+  display: inline-block;
+}
+
+.btn-blue:hover {
+  background-color: #8D292C;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #8D292C;
+  }
+
+  70% {
+      transform: scale(1);
+      box-shadow: 0 0 10px 8px #2a2652;
+  }
+
+  100% {
+      transform: scale(0.95);
+      box-shadow: 0 0 8px 6px #8D292C;
+  }
+}
